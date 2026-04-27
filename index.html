@@ -1,34 +1,40 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Print Hello</title>
+    <title>Phone Store - E-Commerce</title>
     <link rel="stylesheet" href="style.css">
-    <link href="script.js" rel="script">
 </head>
-
 <body>
-
-    <h1>
-        <div style="text-align:center;">Hello World</div>
-    </h1>
-    
-    <ul class="navbar">
-        <li class="nav-item"><a href="default.html">Home <div style="margin: left 200px"></div></a></li>
-        <li class="nav-item"><a href="news.html">News</a></li>
-        <li class="nav-item"><a href="contact.html">Contact</a></li>
-        <li class="nav-item"><a href="about.html">About</a></li>
-    </ul>
-    
-    <div style="text-align:center;">
-        <a href="https://www.optus.com.au/" target="_blank">
-            <img src="https://www.optus.com.au/content/dam/optus/cloud/images/shop/mobile/phones/apple/iphone-17-pro/carousel/sd-01-iphone-17-pro-silver-frontback.version-1757460228576.jpg"
-                alt="iPhone 17 Pro" width="100">
-        </a>
+    <!-- Burger Menu Button -->
+    <div class="burger" onclick="toggleSidebar()">
+        <div class="line"></div>
+        <div class="line"></div>
+        <div class="line"></div>
     </div>
-</body>
 
+    <!-- Sidebar -->
+    <div class="sidebar" id="sidebar">
+        <span class="close-btn" onclick="toggleSidebar()">&times;</span>
+        <a href="index.html">Home</a>
+        <a href="phones.html">Phones</a>
+        <a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
+        <a href="contact.html">Contact</a>
+    </div>
+
+    <!-- Main Content -->
+    <div class="content">
+        <header>
+            <h1>📱 Phone Store</h1>
+            <p>Best phones at best prices!</p>
+        </header>
+
+        <div class="products-container" id="products">
+            <div class="loading">Loading phones...</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
 </html>
