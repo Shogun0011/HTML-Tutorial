@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cart - Phone Store</title>
+    <title>Shopping Cart - TechHub Pro</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -18,26 +18,89 @@
     <div class="sidebar" id="sidebar">
         <span class="close-btn" onclick="toggleSidebar()">&times;</span>
         <a href="index.html">Home</a>
-        <a href="phones.html">Phones</a>
+        <a href="phones.html">Shop</a>
         <a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
+        <a href="about.html">About</a>
         <a href="contact.html">Contact</a>
+        <a href="signin.html" class="nav-signin">Sign In</a>
+        <a href="signup.html" class="nav-signup">Sign Up</a>
     </div>
 
     <!-- Main Content -->
     <div class="content">
-        <header>
-            <h1>🛒 Your Cart</h1>
+        <header class="shop-header">
+            <h1>🛒 Your Shopping Cart</h1>
+            <p>Review your items before checkout</p>
         </header>
 
-        <div class="cart-container" id="cart-items">
-            <p class="loading">Your cart is empty!</p>
-        </div>
+        <div class="cart-wrapper">
+            <div class="cart-container" id="cart-items">
+                <p class="empty-cart">Your cart is empty! <a href="phones.html">Continue Shopping</a></p>
+            </div>
 
-        <div class="cart-total" id="cart-total">
-            <h3>Total: $<span id="total-price">0</span></h3>
-            <button class="checkout-btn" onclick="checkout()">Checkout</button>
+            <div class="cart-sidebar">
+                <div class="cart-total" id="cart-total">
+                    <h3>Order Summary</h3>
+                    <div class="summary-item">
+                        <span>Subtotal:</span>
+                        <span>$<span id="subtotal-price">0</span></span>
+                    </div>
+                    <div class="summary-item">
+                        <span>Shipping:</span>
+                        <span>$<span id="shipping-price">0</span></span>
+                    </div>
+                    <div class="summary-item">
+                        <span>Tax (10%):</span>
+                        <span>$<span id="tax-price">0</span></span>
+                    </div>
+                    <hr>
+                    <div class="summary-item total">
+                        <span>Total:</span>
+                        <span>$<span id="total-price">0</span></span>
+                    </div>
+                    <button class="checkout-btn" onclick="checkout()">Proceed to Checkout</button>
+                    <a href="phones.html" class="continue-shopping-btn">Continue Shopping</a>
+                </div>
+            </div>
         </div>
     </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>About TechHub Pro</h4>
+                <p>Leading provider of premium electronics and technology products since 2020.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="phones.html">Shop</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Customer Service</h4>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="contact.html">Support</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact Info</h4>
+                <p>Email: support@techhubpro.com</p>
+                <p>Phone: 1-800-TECH-HUB</p>
+                <p>Available: Mon-Sun, 9am-10pm EST</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 TechHub Pro. All rights reserved.</p>
+        </div>
+    </footer>
 
     <script src="script.js"></script>
 </body>

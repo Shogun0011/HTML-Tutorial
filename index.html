@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Phone Store - E-Commerce</title>
+    <title>TechHub Pro - Premium Electronics & Accessories</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -18,22 +18,114 @@
     <div class="sidebar" id="sidebar">
         <span class="close-btn" onclick="toggleSidebar()">&times;</span>
         <a href="index.html">Home</a>
-        <a href="phones.html">Phones</a>
+        <a href="phones.html">Shop</a>
         <a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
+        <a href="about.html">About</a>
         <a href="contact.html">Contact</a>
+        <a href="signin.html" class="nav-signin">Sign In</a>
+        <a href="signup.html" class="nav-signup">Sign Up</a>
     </div>
 
     <!-- Main Content -->
     <div class="content">
-        <header>
-            <h1>📱 Phone Store</h1>
-            <p>Best phones at best prices!</p>
+        <!-- Hero Section -->
+        <header class="hero-section">
+            <div class="hero-content">
+                <h1>Welcome to TechHub Pro</h1>
+                <p class="hero-subtitle">Discover the Latest in Technology & Electronics</p>
+                <p class="hero-description">Premium quality products at competitive prices. From smartphones to accessories, we have everything you need.</p>
+                <a href="phones.html" class="cta-button">Shop Now</a>
+            </div>
         </header>
 
+        <!-- Featured Section -->
+        <section class="featured-section">
+            <h2>Featured Products</h2>
+            <p class="section-subtitle">Handpicked selections for you</p>
+        </section>
+
+        <!-- Products Grid -->
         <div class="products-container" id="products">
-            <div class="loading">Loading phones...</div>
+            <div class="loading">Loading premium products...</div>
         </div>
+
+        <!-- Features Section -->
+        <section class="features-section">
+            <div class="feature-card">
+                <div class="feature-icon">🚚</div>
+                <h3>Fast Shipping</h3>
+                <p>Free delivery on orders over $50</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🔒</div>
+                <h3>Secure Payment</h3>
+                <p>100% safe and encrypted transactions</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">↩️</div>
+                <h3>Easy Returns</h3>
+                <p>30-day money-back guarantee</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">💬</div>
+                <h3>24/7 Support</h3>
+                <p>Customer support available anytime</p>
+            </div>
+        </section>
+
+        <!-- Newsletter Section -->
+        <section class="newsletter-section">
+            <h2>Subscribe to Our Newsletter</h2>
+            <p>Get exclusive deals and the latest product updates!</p>
+            <form class="newsletter-form" onsubmit="handleNewsletterSignup(event)">
+                <input 
+                    type="email" 
+                    id="newsletterEmail" 
+                    placeholder="Enter your email" 
+                    required
+                >
+                <button type="submit" class="newsletter-btn">Subscribe</button>
+                <span class="error-message" id="newsletterError"></span>
+            </form>
+        </section>
     </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>About TechHub Pro</h4>
+                <p>Leading provider of premium electronics and technology products since 2020.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="phones.html">Shop</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Customer Service</h4>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="contact.html">Support</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact Info</h4>
+                <p>Email: support@techhubpro.com</p>
+                <p>Phone: 1-800-TECH-HUB</p>
+                <p>Available: Mon-Sun, 9am-10pm EST</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 TechHub Pro. All rights reserved.</p>
+        </div>
+    </footer>
 
     <script src="script.js"></script>
 </body>

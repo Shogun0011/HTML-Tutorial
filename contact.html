@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact</title>
+    <title>Contact Us - TechHub Pro</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -17,17 +17,172 @@
     <!-- Sidebar -->
     <div class="sidebar" id="sidebar">
         <span class="close-btn" onclick="toggleSidebar()">&times;</span>
-        <a href="default.html">Home</a>
-        <a href="news.html">News</a>
-        <a href="contact.html">Contact</a>
+        <a href="index.html">Home</a>
+        <a href="phones.html">Shop</a>
+        <a href="cart.html">Cart</a>
         <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="signin.html" class="nav-signin">Sign In</a>
+        <a href="signup.html" class="nav-signup">Sign Up</a>
     </div>
 
     <!-- Main Content -->
     <div class="content">
-        <h1>Contact Page</h1>
-        <p>Get in touch with us!</p>
+        <header class="shop-header">
+            <h1>Get in Touch</h1>
+            <p>We're here to help and answer any question you might have</p>
+        </header>
+
+        <div class="contact-container">
+            <section class="contact-info">
+                <h2>Contact Information</h2>
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <h3>📧 Email</h3>
+                        <p>support@techhubpro.com</p>
+                        <small>We respond within 24 hours</small>
+                    </div>
+                    <div class="contact-item">
+                        <h3>📞 Phone</h3>
+                        <p>1-800-TECH-HUB (1-800-832-4482)</p>
+                        <small>Mon-Sun, 9am-10pm EST</small>
+                    </div>
+                    <div class="contact-item">
+                        <h3>📍 Address</h3>
+                        <p>123 Tech Avenue</p>
+                        <p>Silicon Valley, CA 94025</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>🕐 Business Hours</h3>
+                        <p>Monday - Friday: 9am - 8pm EST</p>
+                        <p>Saturday - Sunday: 10am - 6pm EST</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="contact-form-section">
+                <h2>Send us a Message</h2>
+                <form id="contactForm" onsubmit="handleContactForm(event)">
+                    <!-- Name -->
+                    <div class="form-group">
+                        <label for="contactName">Full Name <span class="required">*</span></label>
+                        <input 
+                            type="text" 
+                            id="contactName" 
+                            name="name" 
+                            placeholder="Enter your full name"
+                            required
+                        >
+                        <span class="error-message" id="contactNameError"></span>
+                    </div>
+
+                    <!-- Email -->
+                    <div class="form-group">
+                        <label for="contactEmail">Email Address <span class="required">*</span></label>
+                        <input 
+                            type="email" 
+                            id="contactEmail" 
+                            name="email" 
+                            placeholder="Enter your email"
+                            required
+                        >
+                        <span class="error-message" id="contactEmailError"></span>
+                    </div>
+
+                    <!-- Phone -->
+                    <div class="form-group">
+                        <label for="contactPhone">Phone Number <span class="required">*</span></label>
+                        <input 
+                            type="tel" 
+                            id="contactPhone" 
+                            name="phone" 
+                            placeholder="Enter your phone number"
+                            required
+                        >
+                        <span class="error-message" id="contactPhoneError"></span>
+                    </div>
+
+                    <!-- Subject -->
+                    <div class="form-group">
+                        <label for="contactSubject">Subject <span class="required">*</span></label>
+                        <select id="contactSubject" name="subject" required>
+                            <option value="">Select a subject</option>
+                            <option value="order">Order Issue</option>
+                            <option value="product">Product Inquiry</option>
+                            <option value="shipping">Shipping Information</option>
+                            <option value="return">Return or Exchange</option>
+                            <option value="other">Other</option>
+                        </select>
+                        <span class="error-message" id="contactSubjectError"></span>
+                    </div>
+
+                    <!-- Message -->
+                    <div class="form-group">
+                        <label for="contactMessage">Message <span class="required">*</span></label>
+                        <textarea 
+                            id="contactMessage" 
+                            name="message" 
+                            placeholder="Write your message here (minimum 10 characters)"
+                            rows="6"
+                            required
+                            minlength="10"
+                        ></textarea>
+                        <span class="error-message" id="contactMessageError"></span>
+                    </div>
+
+                    <!-- Checkbox -->
+                    <div class="form-group checkbox-group">
+                        <input 
+                            type="checkbox" 
+                            id="contactCopy" 
+                            name="copy"
+                        >
+                        <label for="contactCopy" class="checkbox-label">Send me a copy of this message</label>
+                    </div>
+
+                    <!-- Submit Button -->
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </section>
+        </div>
     </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>About TechHub Pro</h4>
+                <p>Leading provider of premium electronics and technology products since 2020.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="phones.html">Shop</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Customer Service</h4>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="contact.html">Support</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact Info</h4>
+                <p>Email: support@techhubpro.com</p>
+                <p>Phone: 1-800-TECH-HUB</p>
+                <p>Available: Mon-Sun, 9am-10pm EST</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 TechHub Pro. All rights reserved.</p>
+        </div>
+    </footer>
 
     <script src="script.js"></script>
 </body>
